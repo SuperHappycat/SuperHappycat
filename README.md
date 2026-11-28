@@ -9,7 +9,7 @@ Why SuperHappyCat? I like cats, and it, again, stays here because it was the fir
 
 **[LookAtMe](https://lookatme.online)**: autism screening for infants aged 6–9 months,
 using webcam eye tracking that runs fully in the browser (TypeScript + MediaPipe).
-It needs no installation (probably because that would mean making a .dmg and .exe) and your screening is never checked on serves, never on other servers. *By the way, I **must** say that this is a screening research project,
+It needs no installation (probably because that would mean making a .dmg and .exe) and the webcam video never leaves your browser. Only the results (scores and the intake form) get saved, and only when you hit save. *By the way, I **must** say that this is a screening research project,
 not a diagnostic tool.*
 
 #### 🛠️ Things I've built
